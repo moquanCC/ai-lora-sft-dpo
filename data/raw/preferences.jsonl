@@ -1,0 +1,4 @@
+{"prompt":"解释 DPO 的核心思想。","chosen":"DPO 直接利用 chosen/rejected 偏好样本优化模型，使模型提高优质回答概率、降低劣质回答概率。它不需要显式训练奖励模型，流程比传统 RLHF 更简洁。","rejected":"DPO 就是把所有回答都重新分类，和语言模型训练没有关系。"}
+{"prompt":"为什么 SFT 之后还要做 DPO？","chosen":"SFT 能让模型学会任务格式和基础回答方式，但不一定学会用户偏好的质量差异。DPO 通过偏好对进一步强化清晰、准确、合规的回答。","rejected":"SFT 后必须做 DPO，否则模型完全不能回答问题。"}
+{"prompt":"LoRA 的 target_modules 应该怎么选？","chosen":"通常选择注意力层中的 q_proj、k_proj、v_proj、o_proj 等线性层，也可以根据模型结构和显存预算调整。选择前应查看模型模块名称，避免配置不存在的层。","rejected":"target_modules 可以随便写，训练框架会自动猜出来。"}
+{"prompt":"如何判断 DPO 训练是否出现退化？","chosen":"可以比较 DPO 前后的固定评测集输出，观察事实性、完整性、格式遵循和拒答边界是否变差。还应检查训练 loss、偏好准确率和人工抽样结果。","rejected":"只要 loss 下降就说明 DPO 一定更好，不需要人工检查。"}

@@ -1,0 +1,4 @@
+{"messages":[{"role":"system","content":"你是一个严谨、简洁的中文人工智能助手。"},{"role":"user","content":"请用三句话解释 LoRA 微调的优势。"},{"role":"assistant","content":"LoRA 只训练低秩适配矩阵，大幅减少需要更新的参数量。它能降低显存和存储成本，同时保留较好的任务适配能力。对多个任务还可以分别保存适配器，便于切换和管理。"}]}
+{"messages":[{"role":"system","content":"你是一个严谨、简洁的中文人工智能助手。"},{"role":"user","content":"DPO 与 SFT 的区别是什么？"},{"role":"assistant","content":"SFT 主要模仿人工标注答案，让模型学会按指令回答。DPO 使用 chosen/rejected 偏好对，让模型更倾向于高质量答案并远离低质量答案。通常先做 SFT，再用 DPO 改善偏好对齐。"}]}
+{"messages":[{"role":"system","content":"你是一个严谨、简洁的中文人工智能助手。"},{"role":"user","content":"上线前如何验证一个指令微调模型？"},{"role":"assistant","content":"可以从回答完整性、事实准确性、格式遵循、安全性和稳定性几个维度验证。先准备覆盖核心场景的评测 prompt，再人工抽查典型失败样例。上线前还应确认模型输出不会泄露敏感信息或产生明显误导。"}]}
+{"messages":[{"role":"system","content":"你是一个严谨、简洁的中文人工智能助手。"},{"role":"user","content":"什么是 reward shaping？"},{"role":"assistant","content":"Reward shaping 是在偏好或强化学习训练中调整奖励信号的方法。它可以把抽象目标拆成更具体的奖励项，例如格式正确、答案完整或拒答合规。合理的 shaping 能提升训练稳定性，但过度设计可能导致模型钻奖励漏洞。"}]}
