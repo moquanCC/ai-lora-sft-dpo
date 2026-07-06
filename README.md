@@ -93,4 +93,4 @@ DPO 输入采用 chosen/rejected 偏好样本：
 
 ## 注意事项
 
-默认配置使用 `Qwen/Qwen2.5-0.5B-Instruct`，适合教学演示。若显存不足，可换成更小模型或开启 4-bit 量化。
+默认配置使用 `Qwen/Qwen2.5-0.5B-Instruct`。若显存不足，可换成更小模型或开启 4-bit 量化。
